@@ -18,7 +18,7 @@ class Solution {
     private int n;
     private Map<Integer,Integer> map=new HashMap<>();
     TreeNode build(int l1,int r1,int l2,int r2){
-        if(l1>r1 || l2>r2) return null;
+        if(l1>r1) return null;
         int idx=map.get(pre[l1]);
         TreeNode newnode=new TreeNode(pre[l1]);
         newnode.left=build(l1+1,l1+idx-l2,l2,idx-1);
